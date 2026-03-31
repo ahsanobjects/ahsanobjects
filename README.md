@@ -1,5 +1,5 @@
-<h1>Hi, I'm Ahsan Amin 👋</h1>
-<h3>Sr. WordPress Developer & Plugin Builder</h3>
+<h1>Hi, I'm Ahsan Gadit 👋</h1>
+<h3>Senior WordPress Developer</h3>
 
 I am a passionate WordPress developer who loves building plugins that solve real-world problems.  
 With extensive experience in WordPress plugin development, PHP, and modern web technologies, I create
@@ -10,19 +10,19 @@ solutions that improve workflow and user experience.
 ## 🚀 About Me
 
 - 📍 I'm based in Pakistan
-- 💻 See my portfolio at [wpsdev.io](https://wpsdev.io)
-- 📫 You can contact me at **ahsanriaz314@gmail.com**
-- 🔭 I'm currently working at **WPSDEV**
-- 🌱 I'm currently learning **Advanced WordPress Development, Gutenberg Block Development**
+- 🌐 See my portfolio at [WordPress.org](https://profiles.wordpress.org/ahsangadit/)
+- 📧 You can contact me at **ahsan.amin334@gmail.com**
+- 💼 I'm currently working at **WPEXPERTS**
+- 🌱 I'm currently learning **Advanced WordPress Development, Modern PHP & Gutenberg Block Development**
 - 🤝 I'm open to collaborating on **WordPress plugins and themes**
-- 💬 Ask me about **WordPress, PHP, plugin development**
-- ⚡ Fun fact: **I can build your dream plugin overnight :)**
+- 💬 Ask me about **WordPress, PHP, Plugin Development**
+- ⚡ Fun fact: **Building plugins that solve problems nobody asked for 😄**
 
 ---
 
 ## 🌐 Connect With Me
 
-[![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/ahsanobjects/)
+[![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/ahsangadit/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahsanobjects)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahsan-amin-194f991b7/)
 [![Website](https://img.shields.io/badge/WPSDEV-1E90FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://wpsdev.io)
@@ -48,8 +48,8 @@ solutions that improve workflow and user experience.
 
 ## 📦 Published Plugins on WordPress.org
 
-- [Visible support for Zendesk](https://wordpress.org/plugins/visible-support-for-zendesk/) - Integration plugin for Zendesk support system.
-- [Visible URL Media Uploader](https://wordpress.org/plugins/visible-url-media-uploader/) - Import media files directly from URL into your WordPress media library.
+- [Viable Support for Zendesk](https://wordpress.org/plugins/viable-support-for-zendesk/) - Integration plugin for Zendesk support system.
+- [Viable URL Media Uploader](https://wordpress.org/plugins/viable-url-media-uploader/) - Import media files directly from URL into your WordPress media library.
 - More plugins coming soon!
 
 ---
@@ -59,7 +59,7 @@ solutions that improve workflow and user experience.
 I actively contribute to [Post SMTP](https://wordpress.org/plugins/post-smtp/) to complete SMTP solutions for WordPress with logs, alerts, backup SMTP, and mobile app support.
 
 - [Post SMTP on WordPress.org](https://wordpress.org/plugins/post-smtp/)
-- [Post SMTP on GitHub](https://github.com/postsmtp/post-smtp)
+- [Post SMTP on GitHub](https://github.com/wpexpertsio/Post-SMTP/)
 
 ---
 
