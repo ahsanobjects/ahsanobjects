@@ -45,14 +45,6 @@ solutions that improve workflow and user experience.
 
 ---
 
-## 📦 Published Plugins on WordPress.org
-
-- [Viable Support for Zendesk](https://wordpress.org/plugins/viable-support-for-zendesk/) - Integration plugin for Zendesk support system.
-- [Viable URL Media Uploader](https://wordpress.org/plugins/viable-url-media-uploader/) - Import media files directly from URL into your WordPress media library.
-- More plugins coming soon!
-
----
-
 ## 🤝 Contributing to Post SMTP
 
 I actively contribute to [Post SMTP](https://wordpress.org/plugins/post-smtp/) to complete SMTP solutions for WordPress with logs, alerts, backup SMTP, and mobile app support.
