@@ -45,12 +45,40 @@ solutions that improve workflow and user experience.
 
 ---
 
-## 🤝 Contributing to Post SMTP
+## 🤝 Plugin Contributions
 
-I actively contribute to [Post SMTP](https://wordpress.org/plugins/post-smtp/) to complete SMTP solutions for WordPress with logs, alerts, backup SMTP, and mobile app support.
+I actively contribute to WordPress and WooCommerce plugins at **WPEXPERTS**, building solutions for email delivery, forms, spam protection, and ecommerce integrations.
+
+### [Post SMTP](https://wordpress.org/plugins/post-smtp/)
+
+Complete SMTP solutions for WordPress with logs, alerts, backup SMTP, and mobile app support.
 
 - [Post SMTP on WordPress.org](https://wordpress.org/plugins/post-smtp/)
 - [Post SMTP on GitHub](https://github.com/wpexpertsio/Post-SMTP/)
+
+### [Gutena Forms](https://wordpress.org/plugins/gutena-forms/)
+
+Lightweight Gutenberg-native form builder for contact, survey, feedback, and booking forms with spam protection and entry management.
+
+- [Gutena Forms on WordPress.org](https://wordpress.org/plugins/gutena-forms/)
+
+### [CF7 Apps](https://wordpress.org/plugins/contact-form-7-honeypot/)
+
+Modular Contact Form 7 extensions for honeypot, hCaptcha, database entries, redirection, webhooks, and AI form generation.
+
+- [CF7 Apps on WordPress.org](https://wordpress.org/plugins/contact-form-7-honeypot/)
+
+### [WC Shop Sync](https://wordpress.org/plugins/woosquare/)
+
+Square payment gateway and product synchronization for WooCommerce — inventory, orders, customers, and loyalty sync.
+
+- [WC Shop Sync on WordPress.org](https://wordpress.org/plugins/woosquare/)
+
+### [SMTP & Email Logs for WooCommerce](https://woocommerce.com/products/smtp-and-email-logs/)
+
+Reliable WooCommerce email delivery via major SMTP providers with centralized email logs, order-level tracking, and one-click resend.
+
+- [SMTP & Email Logs on WooCommerce.com](https://woocommerce.com/products/smtp-and-email-logs/)
 
 ---
 
